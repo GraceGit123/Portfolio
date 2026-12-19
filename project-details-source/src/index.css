@@ -589,11 +589,14 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 @font-face { font-family: "MiSans Overseas"; font-weight: 900; font-style: normal; font-display: swap; src: url("/Portfolio/projects/fonts/misans/MiSans-Heavy.b15383b85e900748.15.woff2") format("woff2"); unicode-range: U+5F27,U+8FED; }
 
 /* Scoped to the Hotel Task interview strip. */
-.ht-interview-marquee{width:100%;height:184px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
-.ht-interview-lane{overflow:hidden;height:48px}.ht-interview-track{display:flex;width:max-content;animation:ht-interview-scroll 42s linear infinite}
-.ht-interview-set{display:flex;flex:none;gap:40px;padding-right:40px}.ht-interview-item{flex:none;white-space:nowrap;font-family:MiSans,sans-serif;font-size:14px;line-height:22px}
-.ht-interview-item p:first-child{font-weight:700;color:#14213a;margin:0 0 4px}.ht-interview-item p:last-child{font-weight:300;color:#58657b;margin:0}
-.ht-interview-lane:nth-child(2) .ht-interview-track{animation-duration:49s;animation-delay:-12s}.ht-interview-lane:nth-child(3) .ht-interview-track{animation-duration:45s;animation-delay:-6s}
+/* Interview columns share a single transform so all three rows stay aligned. */
+.ht-interview-marquee{width:100%;height:184px;overflow:hidden}
+.ht-interview-track{display:flex;width:max-content;height:100%;animation:ht-interview-scroll 42s linear infinite}
+.ht-interview-set{display:flex;flex:none;height:100%}
+.ht-interview-column{display:flex;flex-direction:column;justify-content:space-between;flex:none;width:max-content;min-width:400px;padding-right:40px;box-sizing:border-box}
+.ht-interview-item{flex:none;white-space:nowrap;font-family:MiSans,sans-serif;font-size:14px;line-height:22px}
+.ht-interview-item p:first-child{font-weight:700;color:#14213a;margin:0 0 4px}
+.ht-interview-item p:last-child{font-weight:300;color:#58657b;margin:0}
 .ht-interview-marquee:hover .ht-interview-track{animation-play-state:paused}
 @keyframes ht-interview-scroll{to{transform:translateX(calc(-100% / 3))}}
 @media(prefers-reduced-motion:reduce){.ht-interview-track{animation:none}}

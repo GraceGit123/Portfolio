@@ -1,7 +1,7 @@
 const assetPathPrefix = "/Portfolio/projects/assets/ht-figma";
 const imgGroup15061 = `${assetPathPrefix}/1672d27121fed32a.png`;
 const imgGroup15001 = `${assetPathPrefix}/948852bf7055be54.png`;
-const img4 = `${assetPathPrefix}/ce12abb15234c4f9.png`;
+const img4 = `${assetPathPrefix}/9ac4016f00ed2877.png`;
 
 export default function Frame() {
   return (
@@ -50,7 +50,7 @@ export default function Frame() {
               </div>
             </div>
           </div>
-          <div className="h-[548px] relative rounded-tl-[16px] rounded-tr-[16px] shrink-0 w-[680px]" data-node-id="40000962:40102" data-name="用 4">
+          <div className="h-[548px] relative rounded-tl-[16px] rounded-tr-[16px] shrink-0 w-[680px]" data-node-id="40000966:43958" data-name="用1 9">
             <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-tl-[16px] rounded-tr-[16px]">
               <img loading="lazy" decoding="async" alt="" className="absolute h-[99.96%] left-0 max-w-none top-[0.04%] w-full" src={img4} />
             </div>
