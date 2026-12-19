@@ -1,7 +1,7 @@
 const assetPathPrefix = "/Portfolio/projects/assets/ht-figma";
 const imgGroup15061 = `${assetPathPrefix}/1672d27121fed32a.png`;
 const imgGroup15001 = `${assetPathPrefix}/948852bf7055be54.png`;
-const img4 = `${assetPathPrefix}/995e0326bb4a2a55.png`;
+const img4 = `${assetPathPrefix}/ce12abb15234c4f9.png`;
 
 export default function Frame() {
   return (
