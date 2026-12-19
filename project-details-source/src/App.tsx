@@ -22,14 +22,18 @@ const promotionChapters = [
   { name: '海外促销', node: '19:8502', mobile: '' },
 ]
 const hotelChapters = [
-  { name: '项目背景', node: '23:81', mobile: '' },
-  { name: '问题梳理', node: '23:14', mobile: '' },
-  { name: '用户调研', node: '23:216', mobile: '' },
-  { name: '设计方向', node: '23:19', mobile: '' },
-  { name: '可读', node: '23:24', mobile: '' },
-  { name: '决策', node: '23:32', mobile: '' },
-  { name: '操作', node: '23:40', mobile: '' },
-  { name: '数据反馈', node: '23:48', mobile: '' },
+  { name: '项目背景', node: '40000962:39814', mobile: '' },
+  { name: '用户调研', node: '40000962:39796', mobile: '' },
+  { name: '问题梳理', node: '40000962:39618', mobile: '' },
+  { name: '设计方向', node: '40000962:39623', mobile: '' },
+  { name: '列表·识别', node: '40000962:39629', mobile: '' },
+  { name: '列表·决策', node: '40000962:39637', mobile: '' },
+  { name: '列表·操作', node: '40000962:39645', mobile: '' },
+  { name: '详情·识别', node: '40000962:39653', mobile: '' },
+  { name: '详情·决策', node: '40000962:39661', mobile: '' },
+  { name: '详情·操作', node: '40000962:39669', mobile: '' },
+  { name: '拜访回执', node: '40000962:39677', mobile: '' },
+  { name: '数据反馈', node: '40000962:39685', mobile: '' },
 ]
 
 const solutionChapters = [
@@ -114,7 +118,7 @@ export default function App() {
   useEffect(() => {
     const area = canvas.current
     if (!area || isPromotion) return
-    const lastContent = area.querySelector<HTMLElement>(isSolution ? '[data-node-id="1:589"]' : isHotel ? '[data-node-id="23:542"]' : '[data-node-id="6:3979"]')
+    const lastContent = area.querySelector<HTMLElement>(isSolution ? '[data-node-id="1:589"]' : isHotel ? '[data-node-id="40000962:39604"]' : '[data-node-id="6:3979"]')
     if (!lastContent) return
     let disposed = false
     const fitContent = () => {
